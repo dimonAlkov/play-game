@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Магазин игрушек · V02</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Магазин игрушек · V02</h1>
+
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="form.html">Форма</a>
+    </nav>
+
+    <p>Выберите игрушку для приятного подарка</p>
+  </header>
+
+  <main class="page">
+    <h2>Популярные игрушки</h2>
+    
+    <!-- Абзац для вывода статуса -->
+    <p id="status" role="status"></p>
+    <button id="show-names" type="button">Показать названия</button>
+    <ul id="names"></ul>
+
+    <article class="card">
+      <h2>Пример игрушки</h2>
+      <img src="игрушки.jfif" alt="Плюшевый мишка — иллюстрация варианта 02" width="400">
+      <p>Удачных покупок!</p>
+    </article>
+
+    <p><a href="catalog.html">Открыть каталог</a></p>
+  </main>
+
+  <footer>
+    <p>Учебный прототип · Магазин игрушек · V02</p>
+  </footer>
+  
+  <!-- Подключение скрипта -->
+  <script src="catalog.js" defer></script>
+</body>
+</html>
