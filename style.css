@@ -3,6 +3,7 @@
 }
 
 body {
+  overflow-wrap: anywhere; /* Разрешает перенос очень длинных слов */
   font-family: Arial, sans-serif;
   font-size: 1rem;
   line-height: 1.5;
@@ -53,7 +54,7 @@ nav {
   padding: 1rem;
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 0.5rem; /* Замените ваш прежний gap: 12px на 0.5rem */
 }
 
 nav a {
@@ -64,6 +65,8 @@ nav a {
   border: 1px solid #204E7A;
   border-radius: 4px;
   text-decoration: none;
+  margin: 0; /* Убираем старый отступ, так как теперь работает gap */
+  max-width: 100%; /* Ссылка не вылезет за край */
 }
 
 nav a:hover {
@@ -133,6 +136,18 @@ img {
   margin-bottom: 0;
 }
 
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.products > .card {
+  flex: 1 1 16rem;
+  min-width: 0;
+  margin-bottom: 0; /* Старый нижний отступ заменяется общим gap */
+}
+
 /* --- ФОРМА --- */
 .request-form {
   background-color: #FFFFFF;
@@ -183,6 +198,9 @@ legend {
 
 .request-form input[type="range"] {
   width: 100%;
+  min-width: 0;      /* ДОБАВИТЬ */
+  max-width: 100%;   /* ДОБАВИТЬ */
+  /* ... остальные ваши свойства (padding, border и т.д.) ... */
 }
 
 .request-form textarea {
@@ -212,4 +230,12 @@ button:focus-visible {
 footer {
   margin-top: 2rem;
   padding-bottom: 2rem;
+}
+@media (max-width: 600px) {
+  main.page {
+    padding: 0.75rem;
+  }
+  .products > .card {
+    flex-basis: 100%;
+  }
 }
